@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>LATAM RP - Login</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(rgba(30,0,50,0.85), rgba(10,0,20,0.95)),
+    url('https://images.unsplash.com/photo-1520034475321-cbe63696469a'); /* fondo */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background: rgba(20,0,40,0.8);
+    padding:40px;
+    border-radius:15px;
+    width:320px;
+    text-align:center;
+    box-shadow: 0 0 25px rgba(150,0,255,0.6);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    margin-bottom:10px;
+    color:#c77dff;
+}
+
+.sub{
+    font-size:13px;
+    margin-bottom:20px;
+    color:#aaa;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+    background:#2a004d;
+    color:white;
+}
+
+input::placeholder{
+    color:#bbb;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background: linear-gradient(90deg, #7b2cbf, #c77dff);
+    border:none;
+    border-radius:8px;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 10px #c77dff;
+}
+
+a{
+    color:#c77dff;
+    font-size:12px;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <div class="logo">LATAM RP</div>
+    <div class="sub">Bienvenido al servidor</div>
+
+    <input type="text" placeholder="Usuario">
+    <input type="password" placeholder="Contraseña">
+
+    <button>Iniciar sesión</button>
+
+    <p><a href="#">¿Olvidaste tu contraseña?</a></p>
+</div>
+
+</body>
+</html>
